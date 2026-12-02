@@ -5,3 +5,5 @@ git hash-object .\file-2.txt -w
 git cat-file -p 926e25093a212e9cdbadc897df38d9abb5d5c448
 git cat-file -p ee7c47b77c6d1932f756a94e2fb3a0faa0dc36b
 cat treefile.txt | git mktree
+
+hi this is conflict
