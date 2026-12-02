@@ -1,0 +1,3 @@
+feature echo management
+req: acc creation
+req: account close
