@@ -9,3 +9,6 @@ cat treefile.txt | git mktree
 hi this is conflict
 
 this is conflict line added
+
+
+stashinggggggggg
